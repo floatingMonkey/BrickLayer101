@@ -1,0 +1,28 @@
+# =====================================================================
+# 论文列表 / Publications —— 追加到 profile.yaml 末尾
+# 格式中立存储：每个信息点单独存，引用格式由 agent 按目标表格现场拼。
+# 你的名字标记：在 authors 里把你自己用 **粗体星号** 或固定写法标出，
+# 方便生成"标注本人"的格式。corresponding: true 表示你是通讯作者。
+# =====================================================================
+
+publications:
+  - id: 1
+    title_en: ""                 # 英文题目（全称，原文照抄）
+    title_zh: ""                 # 若有中文题目
+    authors: []                  # 按原文顺序，如 ["Zhang S", "**Feng D**", "Ruan X"]
+    my_position: ""              # first / co-first / corresponding / co-author
+    corresponding: false         # 你是否通讯作者
+    journal_full: ""             # 期刊全称，如 Physical Review B
+    journal_abbr: ""             # 期刊缩写，如 Phys. Rev. B
+    journal_zh: ""               # 中文期刊名（若投中文刊）
+    year: ""                     # 如 2024
+    volume: ""
+    issue: ""
+    pages: ""                    # 如 045123 或 123-130
+    doi: ""
+    status: "published"          # published / accepted / under review / in prep
+    impact_factor: ""            # 可选，部分申报表要
+    jcr_quartile: ""             # 可选，如 Q1
+    note: ""                     # 备注，如 "ESI高被引" / "封面文章"
+
+  # ↑ 复制这一整块，改 id 为 2、3 …… 共 27 篇

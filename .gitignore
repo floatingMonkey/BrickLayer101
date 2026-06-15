@@ -1,0 +1,27 @@
+# ===== 隐私保护：以下内容绝不提交到仓库 =====
+
+# 填了真实信息的个人档案（模板 profile.yaml 本身见下方例外说明）
+profile.yaml
+profile.secret.yaml
+
+# 你的样表、填好的成品、PPT 成品（含个人数据）
+samples/*
+output/*
+ppt_templates/*
+ppt_output/*
+
+# 但保留空目录结构（占位文件）
+!samples/.gitkeep
+!output/.gitkeep
+!ppt_templates/.gitkeep
+!ppt_output/.gitkeep
+
+# 临时文件
+*.tmp
+~$*
+.DS_Store
+
+# ===== 说明 =====
+# profile.yaml 被忽略是为了防止你提交填好真实信息的版本。
+# 仓库里改为提供 profile.template.yaml 作为模板分发；
+# 使用者 clone 后复制为 profile.yaml 再填写。

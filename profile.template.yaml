@@ -1,0 +1,77 @@
+# =====================================================================
+# 个人信息数据库 / Personal Profile Database  —— 模板，请填入你自己的信息
+# 这是填表 Agent 的唯一数据源。空字段请自行补全。
+# 日期统一用 ISO 格式 YYYY-MM-DD，填表时由 agent 转换为目标格式。
+#
+# ⚠ 隐私提示：填入真实信息后，本文件已被 .gitignore 排除，不会被 git 追踪。
+#   如需团队共享，请只共享本模板，不要提交你填好的版本。
+#   身份证/护照/银行卡等极敏感信息，建议放本地非同步文件，平时留空。
+# =====================================================================
+
+basic:
+  name_zh: ""
+  name_en: ""
+  gender_zh: ""            # 男 / 女
+  gender_en: ""            # Male / Female
+  dob: ""                  # YYYY-MM-DD
+  birthplace_zh: ""
+  birthplace_en: ""
+  nationality_zh: ""
+  nationality_en: ""
+  ethnicity_zh: ""
+  political_status_zh: ""  # 如 中共党员 / 群众
+
+position:
+  title_zh: ""
+  title_en: ""
+  institution_zh: ""
+  institution_en: ""
+  department_zh: ""
+  department_en: ""
+  start_date: ""           # YYYY-MM-DD
+  office_address_zh: ""
+  office_address_en: ""
+
+education:
+  - degree: ""             # 如 PhD / MS / BS
+    school_en: ""
+    school_zh: ""
+    field: ""
+    year: ""
+  # 复制上面整块，添加更多学历
+
+experience:
+  - role_en: ""
+    role_zh: ""
+    org_en: ""
+    org_zh: ""
+    advisor: ""
+    period: ""             # 如 2021-2023
+    note: ""
+
+contact:
+  email: ""
+  email_alt: ""
+  phone: ""
+  wechat: ""
+  address_zh: ""
+  address_en: ""
+  postal_code: ""
+
+research:
+  areas_zh: ""
+  areas_en: ""
+  keywords_en: ""
+  orcid: ""
+  google_scholar: ""
+  paper_count: ""
+
+ids:
+  # ↓↓↓ 极敏感信息：默认留空。如需使用，建议放本地非同步文件后按需读取。
+  id_number: ""
+  passport: ""
+  bank_account: ""
+
+# =====================================================================
+# 论文列表 publications：结构见 publications_block.yaml，按需复制粘贴到此处。
+# =====================================================================
